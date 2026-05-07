@@ -1,0 +1,266 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     background-image: url(back.png);
+    background-size: cover;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+.l1 {
+    background: linear-gradient(#667eea,#764ba2);
+    padding: 1rem 0;
+    position: sticky;
+    
+}
+
+.l2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.l3 {
+    display: flex;
+    align-items: center;
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--white);
+    gap: 10px;
+}
+
+.l4{
+    height: 808px;
+    width: 300px;
+    background:linear-gradient(#667eea,#764ba2) ;
+    margin-top: -5px;
+    
+}
+.l5 {
+    float: left;
+    list-style: none;
+    align-items: center;
+}
+
+.l6a {
+    color: black;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 20px;
+    padding-left: 100px;
+    padding-right: 139px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+
+}
+
+.l6a:hover {
+    color: #ffd700;
+    border-radius: 20px;
+    border-bottom: #ffd700 5px inset;
+    padding-left: 100px;
+    padding-right: 139px;
+    text-align: center;
+    background: #3c84f0;
+}
+
+.l6b {
+    color: black;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 20px;
+    padding-left: 100px;
+    padding-right: 103px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+
+}
+
+.l6b:hover {
+    color: #ffd700;
+    border-radius: 20px;
+    border-bottom: #ffd700 5px inset;
+    padding-left: 100px;
+    background: #3c84f0;
+}
+.l6c {
+    color: black;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 20px;
+    padding-left: 100px;
+    padding-right: 89px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+
+}
+
+.l6c:hover {
+    color: #ffd700;
+    border-radius: 20px;
+    border-bottom: #ffd700 5px inset;
+    padding-left: 100px;
+    background: #3c84f0;
+}
+.l6d {
+    color: black;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 20px;
+    padding-left: 100px;
+    padding-right: 114px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+
+}
+
+.l6d:hover {
+    color: #ffd700;
+    border-radius: 20px;
+    border-bottom: #ffd700 5px inset;
+    padding-left: 100px;
+    background: #3c84f0;
+}
+.l6e {
+    color: black;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 20px;
+    padding-left: 100px;
+    padding-right: 90px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+
+}
+
+.l6e:hover {
+    color: #ffd700;
+    border-radius: 20px;
+    border-bottom: #ffd700 5px inset;
+    padding-left: 100px;
+    background: #3c84f0;
+}
+.l6f {
+    color: black;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 20px;
+    padding-left: 100px;
+    padding-right: 118px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+
+}
+
+.l6f:hover {
+    color: #ffd700;
+    border-radius: 20px;
+    border-bottom: #ffd700 5px inset;
+    padding-left: 100px;
+    background: #3c84f0;
+}
+.l6g {
+    color: black;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 20px;
+    padding-left: 100px;
+    padding-right: 85px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+
+}
+
+.l6g:hover {
+    color: #ffd700;
+    border-radius: 20px;
+    border-bottom: #ffd700 5px inset;
+    padding-left: 100px;
+    background: #3c84f0;
+}
+.l6h {
+    color: black;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 20px;
+    padding-left: 100px;
+    padding-right: 153px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+
+}
+
+.l6h:hover {
+    color: #ffd700;
+    border-radius: 20px;
+    border-bottom: #ffd700 5px inset;
+    padding-left: 100px;
+    background: #3c84f0;
+}
+.l7 {
+    float: right;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 600px;
+    padding: 80px 20px;
+    color: black;
+
+}
+.l7-content h1 {
+    font-size: 3.5rem;
+    color: black;
+}
+
+
+
+.l8 {
+    margin-top: -750px;
+    margin-left: 330px;
+    text-align: center;
+    animation: fadeInup 2s ease-in-out;
+    
+}
+@keyframes fadeInup {
+    0%, 20% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.l9{
+    background-image:url(my.png) ;
+    background-size: cover;
+    font-size: 30px;
+    background-color: #fdfdfd;
+    width: 1000px;
+    height: 400px;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow:0 0 10px rgb(14, 13, 13);
+}
+
+
+
+

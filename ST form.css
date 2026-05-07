@@ -1,0 +1,103 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    background-image: url(back.png);
+    background-size: cover;
+}
+h1{
+    margin-top: -30px;
+    text-align: center;
+    text-decoration: underline;
+    color: rgb(255, 0, 170);
+}
+#l1{
+    padding-top: 50px;
+    padding-bottom: 50px;
+    margin-left: 250px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 10px;
+    height: 700px;
+    width: 830px;
+    animation: fadeInup 1s ease;
+    background: linear-gradient(rgb(75,5,236),white);
+    box-shadow: 0 0 10px gold;
+}
+@keyframes fadeInup {
+    0%{
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(0);
+    }
+    
+}
+#l2{
+    margin-top: 30px;
+    margin-left: 40px;
+    font-size: 20px;
+    color: white;
+}
+.l1{
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 20px;
+    border-style: none;
+    background-color: whitesmoke;
+    margin-left: 0px;
+    text-align: left;
+}
+#l3{
+    float: left;
+}
+#l4{
+    float: right;
+    margin-right: 20px;
+}
+.l2{
+    margin-top: 640px;
+    margin-left: -130px;
+    padding: 15px;
+    border-radius: 20px;
+    border-style: none;
+    background-color: green;
+    color: white;
+}
+.l3{
+    float: right;
+    margin-top: -50px;
+    margin-right: 200px;
+    padding: 15px;
+    border-radius: 20px;
+    border-style: none;
+    background-color: red;
+    color: white;
+}
+#l10{
+    height: 30px;
+    width: 100%;
+    background-color: gray;
+    font-size: 25px;
+    text-align: center;
+    margin-top: 20px;
+}
+.l11{
+    margin-top: -150px;
+    float: left;
+    font-size: 20px;}
+    #sp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    min-width: 250px;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    color: white;
+    display: none;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}

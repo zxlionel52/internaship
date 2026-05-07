@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Registration - EduHub</title>
+    <link rel="stylesheet" type="text/css" href="index.css">
+</head>
+<body>
+    <div class="l20">
+        <a href="Services.html" class="l21"> Back to Services</a>
+        <h1> Employee Registration Form</h1>
+
+        <form id="employeeForm">
+            <div class="l23">
+                <h3> Personal Information</h3>
+                <div class="l24">
+                    <div class="l27">
+                        <label for="firstName">First Name <span class="l26">*</span></label>
+                        <input type="text" id="firstName" name="firstName">
+                    </div>
+                    <div class="l27">
+                        <label for="lastName">Last Name <span class="l26">*</span></label>
+                        <input type="text" id="lastName" name="lastName">
+                    </div>
+                </div>
+                <div class="l28">
+                    <div class="l27">
+                        <label for="dob">Date of Birth <span class="l26">*</span></label>
+                        <input type="date" id="dob" name="dob">
+                    </div>
+                    <div class="l27">
+                        <label for="gender">Gender <span class="l26">*</span></label>
+                        <select id="gender" name="gender">
+                            <option value="">Select Gender</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="l28">
+                    <div class="l27">
+                        <label for="email">Email Address <span class="l26">*</span></label>
+                        <input type="email" id="email" name="email">
+                    </div>
+                    <div class="l27">
+                        <label for="phone">Phone Number <span class="l26">*</span></label>
+                        <input type="tel" id="phone" name="phone" >
+                    </div>
+                </div>
+                <div class="l28">
+                    <div class="l27">
+                        <label for="nationality">Nationality <span class="l26">*</span></label>
+                        <input type="text" id="nationality" name="nationality">
+                    </div>
+                    <div class="l27">
+                        <label for="nid">National ID/Passport <span class="l26">*</span></label>
+                        <input type="text" id="nid" name="nid">
+                    </div>
+                </div>
+            </div>
+            <div class="l23">
+                <h3>Contact Address</h3>
+                <div class="l28 full">
+                    <div class="l27">
+                        <label for="address">Street Address <span class="l26">*</span></label>
+                        <input type="text" id="address" name="address">
+                    </div>
+                </div>
+                <div class="l28">
+                    <div class="l27">
+                        <label for="city">City <span class="l26">*</span></label>
+                        <input type="text" id="city" name="city">
+                    </div>
+                    <div class="l27">
+                        <label for="state">State/Province <span class="l26">*</span></label>
+                        <input type="text" id="state" name="state">
+                    </div>
+                </div>
+                <div class="l28">
+                    <div class="l27">
+                        <label for="zipcode">Zip Code <span class="l26">*</span></label>
+                        <input type="text" id="zipcode" name="zipcode">
+                    </div>
+                    <div class="l27">
+                        <label for="country">Country <span class="l26">*</span></label>
+                        <input type="text" id="country" name="country">
+                    </div>
+                </div>
+            </div>
+           
+            <div class="l23">
+                <h3> Educational Qualifications</h3>
+                <div class="l28">
+                    <div class="l27">
+                        <label for="highestDegree">Highest Degree <span class="l26">*</span></label>
+                        <select id="highestDegree" name="highestDegree">
+                            <option value="">Select Degree</option>
+                            <option value="diploma">Diploma</option>
+                            <option value="bachelor">Bachelor's Degree</option>
+                            <option value="master">Master's Degree</option>
+                            <option value="phd">Ph.D.</option>
+                        </select>
+                    </div>
+                    <div class="l27">
+                        <label for="fieldOfStudy">Field of Study <span class="l26">*</span></label>
+                        <input type="text" id="fieldOfStudy" name="fieldOfStudy">
+                    </div>
+                </div>
+                <div class="l28">
+                    <div class="l27">
+                        <label for="university">University/Institution <span class="l26">*</span></label>
+                        <input type="text" id="university" name="university">
+                    </div>
+                    <div class="l27">
+                        <label for="graduationYear">Year of Graduation <span class="l26">*</span></label>
+                        <input type="number" id="graduationYear" name="graduationYear" min="1990" max="2026">
+                    </div>
+                </div>
+            </div>
+            <div class="l23">
+                <h3>Skills & Expertise</h3>
+                <div class="l28 full">
+                    <div class="l27">
+                        <label>Languages Known <span class="l26">*</span></label>
+                        <div class="l31">
+                            <div class="l32">
+                                <input type="checkbox" id="lang1" name="languages" value="english">
+                                <label for="lang1">English</label>
+                            </div>
+                            <div class="l32">
+                                <input type="checkbox" id="lang2" name="languages" value="spanish">
+                                <label for="lang2">Spanish</label>
+                            </div>
+                            <div class="l32">
+                                <input type="checkbox" id="lang3" name="languages" value="french">
+                                <label for="lang3">French</label>
+                            </div>
+                            <div class="l32">
+                                <input type="checkbox" id="lang4" name="languages" value="german">
+                                <label for="lang4">kinyarwanda</label>
+                            </div>
+                            <div class="l32">
+                                <input type="checkbox" id="lang5" name="languages" value="mandarin">
+                                <label for="lang5">Mandarin</label>
+                            </div>
+                            <div class="l32">
+                                <input type="checkbox" id="lang6" name="languages" value="other">
+                                <label for="lang6">Other</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="l23">
+                <h3>Previous Employment (Most Recent)</h3>
+                <div class="l28">
+                    <div class="l27">
+                        <label for="prevEmployer">Previous Employer <span class="l26">*</span></label>
+                        <input type="text" id="prevEmployer" name="prevEmployer">
+                    </div>
+                    <div class="l27">
+                        <label for="prevPosition">Position <span class="l26">*</span></label>
+                        <input type="text" id="prevPosition" name="prevPosition">
+                    </div>
+                </div>
+                <div class="l28 three">
+                    <div class="l27">
+                        <label for="prevStartDate">Start Date</label>
+                        <input type="date" id="prevStartDate" name="prevStartDate">
+                    </div>
+                    <div class="l27">
+                        <label for="prevEndDate">End Date</label>
+                        <input type="date" id="prevEndDate" name="prevEndDate">
+                    </div>
+                    <div class="l27">
+                        <label for="prevDuration">Duration (Years)</label>
+                        <input type="number" id="prevDuration" name="prevDuration" min="0" max="60">
+                    </div>
+                </div>
+            </div>
+            <div class="l23">
+                <h3> Emergency Contact</h3>
+                <div class="l28">
+                    <div class="l27">
+                        <label for="emergencyName">Contact Person Name <span class="l26">*</span></label>
+                        <input type="text" id="emergencyName" name="emergencyName">
+                    </div>
+                    <div class="l27">
+                        <label for="emergencyRelation">Relationship <span class="l26">*</span></label>
+                        <input type="text" id="emergencyRelation" name="emergencyRelation">
+                    </div>
+                </div>
+                <div class="l28">
+                    <div class="l27">
+                        <label for="emergencyPhone">Phone Number <span class="l26">*</span></label>
+                        <input type="tel" id="emergencyPhone" name="emergencyPhone">
+                    </div>
+                    <div class="l27">
+                        <label for="emergencyEmail">Email Address</label>
+                        <input type="email" id="emergencyEmail" name="emergencyEmail">
+                    </div>
+                </div>
+            <div class="l33">
+                <button type="reset" class="l30">Clear Form</button>
+                <button type="submit" class="l29">Submit Application</button>
+            </div>
+        </form>
+    </div>
+
+    <script src="index.js">
+        
+    </script>
+</body>
+</html>
